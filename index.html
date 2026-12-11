@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PawHouse - Cửa hàng thú cưng, thức ăn, phụ kiện và sản phẩm chăm sóc thú cưng.">
+  <title>PawHouse | Thế giới thú cưng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">🐾 PawHouse – Yêu thương bắt đầu từ những điều nhỏ bé <span> | </span> Miễn phí vận chuyển cho đơn từ 500.000đ</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home"><span class="brand-mark">🐾</span><span>paw<span>house</span><small>HAPPY PETS, HAPPY HOME</small></span></a>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Mở menu">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#home" class="active">Trang chủ</a><a href="#pets">Thú cưng</a><a href="#products">Sản phẩm</a><a href="#about">Giới thiệu</a><a href="#contact">Liên hệ</a>
+      </nav>
+      <button class="cart-trigger" id="openCart" aria-label="Mở giỏ hàng"><span>🛒</span><b>Giỏ hàng</b><i id="cartCount">0</i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-layout">
+        <div class="hero-text">
+          <span class="eyebrow">CHĂM SÓC BÉ CƯNG BẰNG CẢ TRÁI TIM</span>
+          <h1>Một người bạn nhỏ,<br><em>một tình yêu lớn.</em></h1>
+          <p>Khám phá thế giới thú cưng và lựa chọn những sản phẩm phù hợp để mỗi ngày bên người bạn nhỏ đều tràn ngập niềm vui.</p>
+          <div class="hero-buttons"><a class="btn primary" href="#products">Mua sắm ngay <span>→</span></a><a class="btn light" href="#about">Khám phá PawHouse</a></div>
+          <div class="hero-trust"><span>♡</span><div><strong>Luôn đặt thú cưng lên hàng đầu</strong><small>Sản phẩm và thông tin được tuyển chọn kỹ lưỡng</small></div></div>
+        </div>
+        <div class="hero-image-wrap"><img src="images/hero-pet.svg" alt="Chú chó đáng yêu"><div class="hero-bubble bubble-top">🐶 <span><b>Pet lovers</b><small>Góc nhỏ yêu thương</small></span></div><div class="hero-bubble bubble-bottom">💚 <span><b>Happy pets</b><small>Happy home</small></span></div></div>
+      </div>
+    </section>
+
+    <section class="benefits"><div class="container benefit-grid">
+      <div><span>🚚</span><p><b>Giao hàng tiện lợi</b><small>Phí 30.000đ, miễn phí từ 500.000đ</small></p></div>
+      <div><span>🐾</span><p><b>Đa dạng sản phẩm</b><small>Nhiều lựa chọn cho thú cưng</small></p></div>
+      <div><span>💚</span><p><b>Chăm sóc tận tâm</b><small>Đặt sức khỏe bé cưng lên trước</small></p></div>
+      <div><span>🔒</span><p><b>Thanh toán linh hoạt</b><small>COD hoặc chuyển khoản</small></p></div>
+    </div></section>
+
+    <section class="section pets-section" id="pets"><div class="container">
+      <div class="section-heading"><div><span class="eyebrow">NHỮNG NGƯỜI BẠN ĐÁNG YÊU</span><h2>Thế giới <em>thú cưng</em></h2></div><p>Mỗi người bạn nhỏ đều mang một nét đáng yêu riêng. Cùng tìm hiểu để chăm sóc các bé tốt hơn nhé!</p></div>
+      <div class="pet-categories">
+        <a href="#products" class="pet-category"><img src="images/category-dog.svg" alt="Chó"><span>🐶</span><b>Chó cảnh</b><small>Năng động & trung thành</small></a>
+        <a href="#products" class="pet-category"><img src="images/category-cat.svg" alt="Mèo"><span>🐱</span><b>Mèo cảnh</b><small>Dịu dàng & tinh nghịch</small></a>
+        <a href="#products" class="pet-category"><img src="images/category-small-pets.svg" alt="Thỏ"><span>🐰</span><b>Thú cưng nhỏ</b><small>Nhỏ nhắn & đáng yêu</small></a>
+      </div>
+    </div></section>
+
+    <section class="section products-section" id="products"><div class="container">
+      <div class="section-heading"><div><span class="eyebrow">GÓC MUA SẮM PAWHOUSE</span><h2>Sản phẩm <em>nổi bật</em></h2></div><p>Tìm kiếm những món đồ hữu ích cho bữa ăn, vui chơi và chăm sóc người bạn đồng hành.</p></div>
+      <div class="shop-toolbar">
+        <div class="filters" id="categoryFilters">
+          <button class="filter active" data-category="all">Tất cả</button>
+          <button class="filter" data-category="food-dog">Thức ăn chó</button>
+          <button class="filter" data-category="food-cat">Thức ăn mèo</button>
+          <button class="filter" data-category="toy">Đồ chơi</button>
+          <button class="filter" data-category="care">Chăm sóc</button>
+          <button class="filter" data-category="accessory">Phụ kiện</button>
+          <button class="filter" data-category="living">Đồ dùng</button>
+        </div>
+        <div class="shop-controls"><label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Tìm sản phẩm..."></label><select id="sortSelect" aria-label="Sắp xếp sản phẩm"><option value="default">Sắp xếp: Mặc định</option><option value="low">Giá thấp đến cao</option><option value="high">Giá cao đến thấp</option><option value="name">Tên A–Z</option></select></div>
+      </div>
+      <div class="result-line"><span id="resultCount">24 sản phẩm</span><span>Chọn sản phẩm để xem thông tin chi tiết</span></div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="no-results" id="noResults" hidden>Không tìm thấy sản phẩm phù hợp. Hãy thử từ khóa khác nhé!</div>
+    </div></section>
+
+    <section class="promo"><div class="container promo-inner"><div><span class="eyebrow">PAWHOUSE – HAPPY PETS, HAPPY HOME</span><h2>Chăm sóc bé cưng<br><em>mỗi ngày một tốt hơn.</em></h2><p>Lựa chọn sản phẩm phù hợp để hành trình bên thú cưng luôn khỏe mạnh và vui vẻ.</p><a class="btn primary" href="#products">Khám phá sản phẩm <span>→</span></a></div><div class="promo-emoji">🐕<span>♡</span></div></div></section>
+
+    <section class="section about-section" id="about"><div class="container about-layout">
+      <div class="about-photo"><img src="images/about-pets.svg" alt="Minh họa chó và mèo vui vẻ"><div class="photo-sticker">MADE<br>WITH LOVE ♡</div></div>
+      <div class="about-copy"><span class="eyebrow">CÂU CHUYỆN CỦA CHÚNG MÌNH</span><h2>Một nơi nhỏ,<br>ngập tràn <em>yêu thương.</em></h2><p>PawHouse là cửa hàng thú cưng được xây dựng với mong muốn tạo nên một không gian trực tuyến thân thiện dành cho những người yêu động vật. Tại đây, khách hàng có thể tìm hiểu về thú cưng, tham khảo các sản phẩm thức ăn, đồ chơi, phụ kiện và vật dụng chăm sóc.</p><p>Chúng mình tin rằng thú cưng không chỉ là vật nuôi mà còn là thành viên mang đến niềm vui và sự gắn kết cho mỗi gia đình.</p><div class="about-points"><span>✓ Sản phẩm đa dạng</span><span>✓ Thông tin rõ ràng</span><span>✓ Trải nghiệm dễ sử dụng</span></div></div>
+    </div></section>
+
+    <section class="section contact-section" id="contact"><div class="container contact-layout">
+      <div><span class="eyebrow">KẾT NỐI VỚI PAWHOUSE</span><h2>Chúng mình luôn<br><em>sẵn sàng lắng nghe.</em></h2><p>Nếu bạn có câu hỏi hoặc góp ý, hãy liên hệ với PawHouse qua thông tin bên dưới.</p>
+        <div class="contact-detail"><span>☎</span><div><b>Điện thoại</b><a href="tel:0326484537">0326 484 537</a></div></div>
+        <div class="contact-detail"><span>✉</span><div><b>Email</b><a href="mailto:daiphat25032006@gmail.com">daiphat25032006@gmail.com</a></div></div>
+        <div class="contact-detail"><span>⌖</span><div><b>Địa chỉ</b><p>Phường Gò Công, Tỉnh Đồng Tháp</p></div></div>
+      </div>
+      <form class="contact-form" id="contactForm"><h3>Gửi lời nhắn cho chúng mình</h3><label>Họ và tên<input id="contactName" required placeholder="Nhập họ tên"></label><label>Email<input id="contactEmail" type="email" required placeholder="Nhập email"></label><label>Nội dung<textarea id="contactMessage" rows="4" required placeholder="Bạn muốn chia sẻ điều gì?"></textarea></label><button class="btn primary" type="submit">Gửi lời nhắn <span>→</span></button></form>
+    </div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-top"><a class="brand footer-brand" href="#home"><span class="brand-mark">🐾</span><span>paw<span>house</span><small>HAPPY PETS, HAPPY HOME</small></span></a><p>Một người bạn nhỏ, một tình yêu lớn.<br>Cùng tạo nên những khoảnh khắc thật vui.</p><div class="footer-links"><a href="#home">Trang chủ</a><a href="#products">Sản phẩm</a><a href="#about">Giới thiệu</a><a href="#contact">Liên hệ</a></div></div><div class="container footer-bottom"><span>© 2026 PawHouse. All rights reserved.</span><span>Phường Gò Công, Tỉnh Đồng Tháp · 0326 484 537</span></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Giỏ hàng"><div class="drawer-head"><div><span class="eyebrow">PAWHOUSE</span><h3>Giỏ hàng của bạn</h3></div><button class="icon-close" data-close>×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-empty" id="cartEmpty"><span>🛒</span><b>Giỏ hàng đang trống</b><p>Hãy chọn vài món đồ dễ thương cho bé cưng nhé!</p><button class="btn primary" id="continueShopping">Tiếp tục mua sắm</button></div><div class="cart-summary" id="cartSummary"><div><span>Tạm tính</span><b id="subtotal">0đ</b></div><div><span>Phí vận chuyển</span><b id="shippingFee">30.000đ</b></div><div class="total"><span>Tổng cộng</span><strong id="grandTotal">30.000đ</strong></div><small>Miễn phí vận chuyển cho đơn hàng từ 500.000đ.</small><button class="btn primary checkout-start" id="checkoutStart">Tiến hành đặt hàng →</button></div></aside>
+
+  <div class="modal" id="productModal"><div class="modal-backdrop" data-close></div><div class="product-modal modal-panel"><button class="icon-close modal-x" data-close>×</button><div id="productDetail"></div></div></div>
+  <div class="modal" id="checkoutModal"><div class="modal-backdrop" data-close></div><div class="checkout-panel modal-panel"><button class="icon-close modal-x" data-close>×</button><span class="eyebrow">HOÀN TẤT ĐƠN HÀNG</span><h2>Thông tin <em>đặt hàng</em></h2><form id="checkoutForm"><div class="form-grid"><label>Họ và tên *<input id="buyerName" required minlength="2" placeholder="Tên người nhận"></label><label>Số điện thoại *<input id="buyerPhone" required pattern="[0-9]{9,11}" placeholder="Số điện thoại"></label></div><label>Email<input id="buyerEmail" type="email" placeholder="Email (không bắt buộc)"></label><label>Địa chỉ nhận hàng *<textarea id="buyerAddress" required rows="2" placeholder="Số nhà, đường, phường/xã, tỉnh/thành"></textarea></label><label>Phương thức thanh toán<select id="paymentMethod"><option value="Thanh toán khi nhận hàng (COD)">Thanh toán khi nhận hàng (COD)</option><option value="Chuyển khoản ngân hàng">Chuyển khoản ngân hàng</option></select></label><label>Ghi chú đơn hàng<textarea id="orderNote" rows="2" placeholder="Ghi chú thêm (nếu có)"></textarea></label><div class="checkout-total" id="checkoutTotal"></div><button class="btn primary full" type="submit">Xác nhận đặt hàng <span>→</span></button></form><p class="secure-note">🔒 Thông tin được sử dụng để minh họa quy trình đặt hàng trên website.</p></div></div>
+  <div class="modal" id="successModal"><div class="modal-backdrop" data-close></div><div class="success-panel modal-panel"><div class="success-icon">✓</div><span class="eyebrow">PAWHOUSE – CẢM ƠN BẠN</span><h2>Đặt hàng <em>thành công!</em></h2><p id="successMessage"></p><div class="order-number" id="orderNumber"></div><div class="success-actions"><button class="btn primary" id="finishOrder">Hoàn tất</button></div></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="back-top" id="backTop" aria-label="Lên đầu trang">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
